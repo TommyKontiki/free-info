@@ -2,10 +2,14 @@
 Aller vers le [menu princupal](index.md)
 
 ## Document
-i7-8 550 U (Intel core)
+i7-8550U (Intel core)
 
 **i7**: Catégorie  
-__8__: Génération
+__8__: Génération  
+**550**: Numéro de modèle\
+__U__*(suffixe)*: Processeur conçu pour économiser de l'énérgie\
 
-__U__*(suffixe)*: Processeur qui économise de l'énérgie\
-**H**_(suffixe)_: Privilègie les performances
+### Autres suffixes
+- **H** : Processeur conçu pour privilègier les performances
+- **K** : Processeur de bureau avec coefficient multiplicateur débloqué.
+- **F** : Processeur nécessitant une carte graphique dédiée pour l'affichage.
