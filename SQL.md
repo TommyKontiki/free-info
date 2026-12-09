@@ -19,3 +19,12 @@ SELECT
     END
 FROM triangles
 ```
+
+### Fonction à connaitre
++ **CONCAT()** : concatenate 2 chaines (Prend 2 chaines en paramètres).
++ **LOWER()** : met une chaine en miniscule.
++ **SUBSTR()** : retourne une portion de chaine.  
+  Paramètres:  
+  1. chaine(Nom de la colonne)
+  2. Position de début(Première élément: 1)
+  3. Nombre de caractères à prendre(à partir de la position)
