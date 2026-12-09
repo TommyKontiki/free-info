@@ -38,3 +38,23 @@ ___
 ```cmd
 sudo nano /var/www/html/info.php
 ```
+
+#### _Remarque_:
+On peut accéder aux fichiers du Distro(WSL) depuis windows via Powershell comme ceci:
+```powershell
+explorer.exe \\wsl$\Debian
+```
+Ou bien directement dans la barre d'adresse de l'Explorateur Windows, entrer ceci : `\\wsl$\Debian` puis appuyer "Entrer"
+
+Si vous tentez de créer un dossier ou un fichier dedans, vous aurez une erreur(Problème de droit). Pour vérifier le propriétaire, allez directement dans debian et lancer :
+```cmd
+ls -ld /var/www/html
+id
+```
+
+Ensuite, modifier le propriétaire et le groupe du dossier "/var/www/html/" pour que l'utilisateur actuelle(Explorateur-Windows et l'user sur debian) puisse la manipuler:
+```cmd
+sudo chown -R $USER:$USER /var/www/html
+sudo chmod -R 775 /var/www/html
+```
+Maintenant tu peux créer des sites static dans le dossier "/var/www/html"
