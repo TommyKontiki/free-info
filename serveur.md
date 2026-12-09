@@ -58,3 +58,26 @@ sudo chown -R $USER:$USER /var/www/html
 sudo chmod -R 775 /var/www/html
 ```
 Maintenant tu peux créer des sites static dans le dossier "/var/www/html"
+
+## Utilisation de la base de données (MariaDB)
+Pour accéder à l'invite de commande de MariaDB, lancer cette commande dans Debian(WSL) :
+```cmd
+sudo mariadb
+```
+Ensuite, il est possible de lancer des requêtes SQL.
+
+## Monitoring
+Lancer ceci pour trouver les services actives :
+```cmd
+systemctl --type=service --state=running
+```
+
+Et ceci pout trouver les ports ouverts: 
+```cmd
+sudo ss -tulpn
+```
+
+Et pour les logs apache2:
+```cmd
+sudo tail -f /var/log/apache2/error.log
+```
