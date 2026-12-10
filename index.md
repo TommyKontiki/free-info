@@ -4,3 +4,4 @@
 * [Distinction de Processeurs](./CPU.md)
 * [Requête SQL](./SQL.md)
 * [Serveur WSL](./serveur.md)
+* [Serveur MariaDB (Dans WSL)](./serveur_mariadb.md)
