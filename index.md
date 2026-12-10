@@ -1,6 +1,6 @@
 # Menu
-**Utilise ces liens pour retrouver des documents**
+**Utilises ces liens pour retrouver des documents**
 
-* [Distinction de Processeur](./CPU.md)
+* [Distinction de Processeurs](./CPU.md)
 * [Requête SQL](./SQL.md)
 * [Serveur WSL](./serveur.md)

@@ -1,5 +1,5 @@
 # Note SQL
-Aller vers le [menu princupal](index.md)
+Aller vers le [menu principal](index.md)
 
 ## Document
 ### Condition
@@ -27,4 +27,4 @@ FROM triangles
   Paramètres:  
   1. chaine(Nom de la colonne)
   2. Position de début(Première élément: 1)
-  3. Nombre de caractères à prendre(à partir de la position)
+  3. Nombre de caractères à prendre(à partir de la position de début)

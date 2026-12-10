@@ -1,5 +1,5 @@
 # Processeur
-Aller vers le [menu princupal](index.md)
+Aller vers le [menu principal](index.md)
 
 ## Document
 i7-8550U (Intel core)
