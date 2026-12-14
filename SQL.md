@@ -28,3 +28,39 @@ FROM triangles
   1. chaine(Nom de la colonne)
   2. Position de début(Première élément: 1)
   3. Nombre de caractères à prendre(à partir de la position de début)
+
+### Pivot
+Pivoter selon la table **occupation** et trier les **noms** par **ordre alphabétique**
+```sql
+WITH job AS (
+    SELECT 
+        name,
+        occupation,
+        ROW_NUMBER() OVER (PARTITION BY occupation ORDER BY name) AS rn
+    FROM occupations
+)
+SELECT 
+    MAX(CASE WHEN occupation = 'Doctor' THEN name END) AS 'Doctor',
+    MAX(CASE WHEN occupation = 'Professor' THEN name END) AS 'Professor',
+    MAX(CASE WHEN occupation = 'Singer' THEN name END) AS 'Singer',
+    MAX(CASE WHEN occupation = 'Actor' THEN name END) AS 'Actor'
+FROM job
+GROUP BY rn
+ORDER BY rn
+```
+##### __explications__: 
+- _PARTITION BY profession_ recommence la numérotation à 1 pour chaque profession.
+- _ORDER BY nom_ attribue les numéros par ordre alphabétique.
+- _GROUP BY rn_ met sur la même ligne tous les noms de même rang.
+- _CASE_ place chaque nom dans sa colonne.
+- _MAX_ ignore les NULL pour ne garder que ce nom.\
+**NB**: Sans le rn, MAX(CASE ...) ne renverrait qu'une seule ligne, avec le dernier nom alphabétique de chaque profession.
+
+#### Equivantent de DESCRIBE:
+```sql
+-- Équivalent à DESCRIBE mais en SELECT
+SELECT COLUMN_NAME, COLUMN_TYPE, IS_NULLABLE, COLUMN_KEY, EXTRA
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_SCHEMA = DATABASE() -- ta base actuelle
+  AND TABLE_NAME = 'utilisateurs';
+```
