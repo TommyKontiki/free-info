@@ -30,3 +30,22 @@ Aller vers le [menu principal](index.md)
 - **/boot** : fichiers de démarrage.
 /lost+found : fichiers récupérés après une réparation du système de fichiers ext4.
 - **/init** : le programme de démarrage propre à WSL, à ne pas toucher.
+
+# Courses (https://www.geeksforgeeks.org/linux-unix/30-days-of-linux/)
+## Operating system
+- Software
+- Operate, control, coordinate the hardware and ressources
+
+## Linux architecture:
+1. Hardware
+2. Kernel
+3. Shell
+4. Application
+
+**System Libraries and Utilities(ex: GNU C Library (glibc))**: provides standard functions and APIs that applications use to interact with the kernel
+**Parents**: Debian, Red Hat, Arch
+
+**Find the current OS**:
+```cmd
+grep -E '^(VERSION|NAME)=' /etc/os-release
+```
