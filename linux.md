@@ -49,3 +49,33 @@ Aller vers le [menu principal](index.md)
 ```cmd
 grep -E '^(VERSION|NAME)=' /etc/os-release
 ```
+
+## Commands:
+1. pwd (print working directory)
+2. ls (list files and directories)
+3. cd (change directory)
+4. mkdir (make directory)
+5. rmdir (remove empty directory)
+6. cp(copy)
+
+   Example: cp ~/Downloads/image.jpg ~/Pictures
+7. mv(move)
+
+   Move or rename directory or file  
+   ex: mv  ~/Downloads/image.jpg  ~/Pictures
+
+## Difference between Windows and Linux File System
+|Windows|Linux|
+|:-----:|:---:|
+|drive-based structure(C:, D:, and E:)|single, unified directory tree structure starting from the root directory (/)|
+|Not case-sensitive|case-sensitive|
+|Simpler file permission management|advanced and granular permission control for users, groups, and others.|
+|Primarily uses the NTFS file system|Commonly uses the Ext4 file system|
+|user-friendly and easy to use|Highly flexible and powerful|
+
+## Symbole:
+**~**: home directory (cd ~ = cd /home)\
+**.**: The folder you're in right now\
+**..**: The parent folder(ex: cd ..)\
+
+Run `tree` to see all the folders at once.
