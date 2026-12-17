@@ -79,3 +79,15 @@ grep -E '^(VERSION|NAME)=' /etc/os-release
 **..**: The parent folder(ex: cd ..)\
 
 Run `tree` to see all the folders at once.
+
+## Directory
+**Special type of file** :
+- metadata
+- mapping with files and other directory
+
+_Delete one folder and its contents:_ `rm -rf GFG`\
+_To move back to last directory you were in:_ `cd -`\
+_Copy a folder and its contents_: `cp -r <source/folder> <target/folder>`\
+_Move a folder(and its contents)_: `mv <source/folder> <target/folder>`\
+_Rename directory_: `mv old_name new_name`\
+-Check directory(and file) size: `du -h`
