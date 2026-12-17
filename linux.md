@@ -91,3 +91,29 @@ _Copy a folder and its contents_: `cp -r <source/folder> <target/folder>`\
 _Move a folder(and its contents)_: `mv <source/folder> <target/folder>`\
 _Rename directory_: `mv old_name new_name`\
 -Check directory(and file) size: `du -h`
+
+## Viewing file content
+_Show the content files_: `cat <file1> <file2>`\
+___Output redirection___: >\
+_Create file or override its content:_ `cat > note.md` followed by **CTRL + D** After **typinig** contents\
+_Concatenate 2 files_: `cat <file1> <file2> > <output_file>`
+
+### Options:
+- `cat -n <filename>` : display the content of a file along with line numbers.(-b for only non-empty lines)
+- `cat -s <filename>` : remove multiple consecutive empty lines.
+- `cat -E <filename>` : highlight the end of each line.
+- `cat -A <filename>` : display Non-Printing Characters(space, tabs, ...).
+- `cp index.html -- -other.html` and `cat -- -other.html` : When the file name begins with dash.
+
+### Append the Content of One File to Another File
+**>>**: Append operation
+`cat <file1> >> <file2>` : The content of file1 will be added at the end of the content of file2.
+
+### Append the content of a file manually in the terminal
+`cat >> <filename>` followed by **CTRL + D** after **typing new content** in the current terminal.
+
+### Display in reverse order:
+`tac <filename>`: The last line will be showen first and the first line will be show last.
+
+### Display the content of all markdown file
+`cat *.md` : * is a wildcard
