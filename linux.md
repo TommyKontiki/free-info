@@ -117,3 +117,6 @@ _Concatenate 2 files_: `cat <file1> <file2> > <output_file>`
 
 ### Display the content of all markdown file
 `cat *.md` : * is a wildcard
+
+## Text editor
+`sudo apt install kate` puis `kate` et une nouvelle fenetre s'active(Utiliser XMing s'il s'agit d'un system en mode console).
