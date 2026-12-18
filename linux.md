@@ -120,3 +120,8 @@ _Concatenate 2 files_: `cat <file1> <file2> > <output_file>`
 
 ## Text editor
 `sudo apt install kate` puis `kate` et une nouvelle fenetre s'active(Utiliser XMing s'il s'agit d'un system en mode console).
+
+## Install deb package
+```cmd
+sudo dpkg -i package_name.deb
+```
