@@ -125,3 +125,9 @@ _Concatenate 2 files_: `cat <file1> <file2> > <output_file>`
 ```cmd
 sudo dpkg -i package_name.deb
 ```
+
+## Key dans nano
+Le symbole **^** signifie la touche Ctrl.\
+Et **M-** signifie la touche Alt (le « M » vient de Meta).
+
+Donc **^X** = ___Ctrl+X___, et **M-U** = ___Alt+U___.
